@@ -211,9 +211,16 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE = [
   {
+    organization: 'Cloudstaff',
+    role: 'Agentic Engineer Trainee',
+    period: 'Jan 2027 - Present',
+    summary:
+      'Building and maintaining web application features and AI agent tools—leveraging AI coding assistants with thorough code review, refining agent prompts, testing against edge cases, and flagging AI risks.'
+  },
+  {
     organization: 'Freelance Development',
     role: 'Web & Mobile Developer',
-    period: 'May 2025 – Present',
+    period: 'May 2025 – Oct 2026',
     summary:
       'Developed custom web and mobile applications for academic organizations, handling requirements, design, development, and deployment.',
   },
